@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/logica.js"></script>
+</head>
+<body>
+
+<!--nav-->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Noticias</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="admin.html">Admin</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="registro.html">Sing Up</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            About
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="mision.html">Mision</a></li>
+            <li><a class="dropdown-item" href="vision.html">Vision</a></li>
+            <li><a class="dropdown-item" href="equipo-trabajo.html">equipo de trabajo</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" id="buscar"/>
+        <button class="btn btn-outline-success" type="button" onclick="busqueda()" >Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!--noticias-->
+<div class="noticias">
+<div class="container text-center">
+  <div class="row">
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+            <img src="imagenes/noticia 1.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+            <h5 class="card-title">Miles de indígenas retornarán a sus territorios ancestrales en Risaralda y Chocó</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            <a href="https://www.eldiario.com.co/noticias/risaralda/miles-de-indigenas-retornaran-a-sus-territorios-ancestrales-en-risaralda-y-choco/" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+            <img src="imagenes/noticia 2.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+            <h5 class="card-title">Fiestas de la Cosecha dejaron más de $75.000 millones en Pereira</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            <a href="https://www.eldiario.com.co/noticias/economia/fiestas-de-la-cosecha-dejaron-mas-de-75-000-millones-en-pereira/" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+            <img src="imagenes/noticia 3.webp" class="card-img-top" alt="...">
+            <div class="card-body">
+            <h5 class="card-title">Santiago Sánchez, listo para el Clásico RCN 2025</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+            <a href="https://www.eldiario.com.co/deportes/santiago-sanchez-listo-para-el-clasico-rcn-2025/" class="btn btn-primary">Go somewhere</a>
+            </div>
+        </div>
+    </div>
+  </div>
+</div>
+</div>
+<hr>
+<div class="container text-center">
+  <div class="row">
+    <div class="col">
+      <h3>Otras Paginas de noticias...</h3>
+    </div>
+  </div>
+  <div class="otros">
+  <div class="row">
+    <div class="col-6">
+      <p>Nacionales</p>
+        <div class="dropdown-center">
+            <button class="btn btn-light btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Bogota
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://www.eltiempo.com/">El tiempo</a></li>
+                <li><a class="dropdown-item" href="https://www.elespectador.com/">El espectador</a></li>
+            </ul>
+        </div>
+        <div class="dropdown-center">
+            <button class="btn btn-light btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Neiva
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://www.lanacion.com.co/">La Nacion</a></li>
+                <li><a class="dropdown-item" href="https://diariodelhuila.com/">El diario del Huila</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="col-6">
+        <p>Internacionales</p>
+            <div class="dropdown-center">
+            <button class="btn btn-light btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            USA
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">New York Times</a></li>
+                <li><a class="dropdown-item" href="#">Los Angeles Times</a></li>
+            </ul>
+            </div>
+            <div class="dropdown-center">
+            <button class="btn btn-light btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Argentina
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">La Nacion</a></li>
+                <li><a class="dropdown-item" href="#">El clarin</a></li>
+            </ul>
+        </div>
+    </div>
+  </div>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

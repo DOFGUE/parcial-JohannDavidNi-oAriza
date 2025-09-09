@@ -1,0 +1,55 @@
+.noticias{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.form-select{
+    width: 200px;
+    align-items: center;
+}
+.col-6{
+    margin-top: 20px;
+
+}
+.otros{
+    width: 80%;
+    margin: auto;
+   
+}
+.dropdown-center{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.formulario{
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    align-items: center;
+    text-align: center;
+}
+.col{
+    margin-top: 20px;
+}
+.col-auto{
+    width: 150px;
+}
+.disposicion{
+    display: flex;
+}
+.alineado{
+    display: flex;
+    width: 300px;
+}
+.fila-actividades{
+
+    text-align: left;
+}
+.card{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
